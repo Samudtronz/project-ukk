@@ -1,0 +1,22 @@
+/* === STAR RATING === */
+.star-rating {
+    direction: rtl;
+    display: inline-flex;
+    font-size: 26px;
+}
+
+.star-rating input {
+    display: none;
+}
+
+.star-rating label {
+    color: #d3d3d3;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.star-rating input:checked ~ label,
+.star-rating label:hover,
+.star-rating label:hover ~ label {
+    color: #ffc107;
+}
